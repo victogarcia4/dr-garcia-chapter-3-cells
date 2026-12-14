@@ -1,0 +1,4 @@
+# Local Netlify folder
+.netlify
+*.zip
+__pycache__/
