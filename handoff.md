@@ -1,6 +1,6 @@
 # Chapter 3 Cells handoff · December 14, 2026
 
-[Student home](https://dr-garcia-chapter-3.netlify.app/)
+[Student home](https://dr-garcia-composite-cell.netlify.app/)
 
 - [Cell Organelles](https://dr-garcia-cell-organelles.netlify.app/) · 3:53
 - [Membrane Transport](https://dr-garcia-membrane-transport.netlify.app/) · 3:46
