@@ -78,7 +78,7 @@ ol {
   margin: 1.6rem 0 2.6rem;
   display: grid;
   gap: 1.4rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .lsc-product a.lesson {
   display: block;
@@ -107,7 +107,7 @@ html.lsc-highlight-links .lesson h2 {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 2.9;
+  aspect-ratio: 1.78;
   object-fit: cover;
 }
 .frame span {
@@ -162,13 +162,13 @@ summary {
 .lsc-product .lsc-a11y-launcher {
   display: none;
 }
-@media (max-width: 49rem) {
+@media (max-width: 62rem) {
   ol {
     grid-template-columns: 100%;
     gap: 1.1rem;
   }
   .frame img {
-    aspect-ratio: 2.45;
+    aspect-ratio: 2.1;
   }
   .info {
     padding: 1rem;
